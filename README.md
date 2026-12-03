@@ -1,8 +1,10 @@
 # 🏠 신동아부동산 도구함
 
+> ⚠️ **이 저장소는 2026-12-03에 이전했습니다.** 새 주소는 **https://sindonga.github.io/** (저장소 `sindonga/sindonga.github.io`)입니다. 이 저장소의 `index.html`은 새 주소로 넘겨주는 안내 페이지만 남아 있고, 이전 버전 앱은 `app.html`에 보관돼 있습니다.
+
 신동아공인중개사사무소 실무 도구 모음. GitHub Pages로 열리는 한 장짜리 페이지입니다.
 
-- 주소: https://syd89111259-cpu.github.io/Sindonga-tools/
+- 주소: https://sindonga.github.io/
 - 지금 있는 도구
   - **📊 실거래가 카드 생성기** — 국토교통부 아파트 매매 실거래가를 불러와 카톡·블로그용 카드 이미지(PNG)와 SNS 글을 만듭니다.
   - **🔍 실거래 조회** — 두 가지 방식입니다.
