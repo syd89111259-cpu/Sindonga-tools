@@ -987,7 +987,8 @@ class MainActivity : AppCompatActivity() {
 
                 val hm = SimpleDateFormat("HH:mm", Locale.KOREA).format(Date(startMs))
                 val oldMemo = cardJson.optString("memo", "")
-                val addition = "[$hm] " + transcriptNow.trim()
+                // 임장카드 메모에는 녹음 시각([HH:MM])을 넣지 않고 정리된 텍스트만 이어 붙인다
+                val addition = transcriptNow.trim()
                 val newMemo = if (oldMemo.trim().isEmpty()) addition else oldMemo.trimEnd() + "\n" + addition
                 cardJson.put("memo", newMemo)
                 data.put("updatedAt", isoNowUtc())
